@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123b3a">
+  <meta name="description" content="Catalog personal de sisteme stomatologice.">
+  <title>Catalog stomatologic</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="./"><span class="brand-mark">✚</span><span><strong>Catalog</strong><small>STOMATOLOGIC</small></span></a><span class="sync-label" id="syncStatus">Se încarcă...</span></header>
+  <main class="container">
+    <section id="catalogView">
+      <div class="intro"><div><p class="eyebrow">BIBLIOTECA TA TEHNICĂ</p><h1>Sisteme stomatologice</h1><p class="muted">Catalog comun, disponibil pe calculator și telefon.</p></div><div class="count-card"><strong id="systemCount">0</strong><span>sisteme</span></div></div>
+      <div class="toolbar"><label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Caută după denumire..." autocomplete="off"></label></div>
+      <div class="filter-row" id="filterRow"><button class="filter-chip active" data-filter="all">Toate</button><button class="filter-chip" data-filter="MUA">MUA</button><button class="filter-chip" data-filter="IM">IM</button><button class="filter-chip" data-filter="Altele">Altele</button></div>
+      <div id="systemGrid" class="system-grid"></div>
+      <div id="emptyState" class="empty-state"><div class="empty-icon">▤</div><h2>Catalogul este gol</h2><p>Adaugă sisteme în fișierul <strong>catalog.json</strong> și fotografiile în folderul <strong>images</strong>.</p></div>
+      <p class="footer-note">Actualizările publicate pe GitHub apar la următoarea reîncărcare a paginii.</p>
+    </section>
+    <section id="detailView" hidden>
+      <button class="back-btn" id="backBtn">← Înapoi la catalog</button>
+      <div class="detail-heading"><div><p class="eyebrow">FIȘA SISTEMULUI</p><h1 id="detailName"></h1><p class="muted" id="detailCategory"></p></div></div>
+      <p class="detail-description" id="detailDescription"></p>
+      <div class="photo-grid">
+        <article class="photo-panel"><div class="photo-label"><span>01</span><strong>Implant</strong></div><img id="implantImage" alt="Fotografia implantului"><p id="implantEmpty" class="photo-placeholder" hidden>Fotografia nu este disponibilă.</p></article>
+        <article class="photo-panel"><div class="photo-label"><span>02</span><strong>Ti-base / componentă</strong></div><img id="tibaseImage" alt="Fotografia Ti-base-ului"><p id="tibaseEmpty" class="photo-placeholder" hidden>Fotografia nu este disponibilă.</p></article>
+      </div>
+    </section>
+  </main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>

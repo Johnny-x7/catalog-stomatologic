@@ -1,0 +1,2 @@
+Pune aici fotografiile implanturilor si Ti-base-urilor.
+Pastreaza numele fisierelor identic cu caile din catalog.json.
